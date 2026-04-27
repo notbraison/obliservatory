@@ -18,23 +18,9 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: 'Obliservatory — Essays on Fintech, Agriculture & Africa',
   description: 'Analytical, insight-driven pieces on fintech, agriculture, sustainability, and technology in Africa.',
-  generator: 'v0.app',
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: '/observatory.png',
+    apple: '/observatory.png',
   },
 }
 
