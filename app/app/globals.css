@@ -1,0 +1,93 @@
+@import 'tailwindcss';
+
+:root {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+@layer base {
+  html {
+    background-color: #FAFAF9;
+  }
+
+  body {
+    background-color: #FAFAF9;
+    color: #111827;
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-family: var(--font-serif);
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+  }
+
+  @media (min-width: 768px) {
+    h1 {
+      font-size: 3rem;
+    }
+  }
+
+  h2 {
+    font-family: var(--font-serif);
+    font-size: 1.875rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+    margin-top: 2rem;
+  }
+
+  h3 {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+
+  a {
+    color: #047857;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  blockquote {
+    border-left: 4px solid #047857;
+    padding-left: 1.5rem;
+    font-style: italic;
+    color: #6B7280;
+    margin: 1.5rem 0;
+  }
+
+  strong {
+    font-weight: 600;
+    color: #111827;
+  }
+
+  ul, ol {
+    margin-bottom: 1.5rem;
+    margin-left: 1.5rem;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+
+  code {
+    background-color: #f3f4f6;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    font-family: 'Monaco', 'Menlo', monospace;
+    font-size: 0.875rem;
+  }
+}
